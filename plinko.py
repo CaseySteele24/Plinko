@@ -8,7 +8,7 @@ NUM_COLS = 24
 PEG_RADIUS = 5
 CHIP_RADIUS = 10
 BOARD_WIDTH = 1100
-BOARD_HEIGHT = 700
+BOARD_HEIGHT = 1000
 LANDING_NAMES = ["Adam", "Casey", "Chris", "TTay", "JBaby", "Cup",
                  "Jay", "Lucas", "Cam", "Luke", "David", "Danny"]
 NUM_SLOTS = len(LANDING_NAMES)
